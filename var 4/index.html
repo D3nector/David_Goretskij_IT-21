@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Форма користувача - Варіант 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="auth-section">
+            <h1>Реєстрація / Вхід</h1>
+            <form id="user-form">
+                <input type="text" id="name" placeholder="Ім'я" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="tel" id="phone" placeholder="Телефон" required>
+                <input type="password" id="password" placeholder="Пароль" required>
+                
+                <div class="button-group">
+                    <button type="button" id="login-btn">Увійти</button>
+                    <button type="button" id="clear-btn" class="danger">Очистити дані</button>
+                </div>
+                <p class="hint">Дані зберігаються автоматично при введенні.</p>
+            </form>
+        </div>
+
+        <div id="profile-section" style="display: none;">
+            <h1>Ваш профіль</h1>
+            <div class="profile-card">
+                <p><strong>Email:</strong> <span id="display-email"></span></p>
+                <label>Ім'я:</label>
+                <input type="text" id="edit-name">
+                <label>Телефон:</label>
+                <input type="tel" id="edit-phone">
+                
+                <button id="save-edit-btn">Зберегти зміни</button>
+                <button id="logout-btn" class="secondary">Вийти</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
