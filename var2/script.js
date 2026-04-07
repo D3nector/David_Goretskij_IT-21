@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     visitHistory.push(currentVisit);
-    
+     
     //Зберігаємо оновлений масив назад у localStorage//
     localStorage.setItem('visitHistory', JSON.stringify(visitHistory));
 
